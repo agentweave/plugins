@@ -9,21 +9,21 @@
       "name": "cortex",
       "description": "Coordinate a team of AI agents through a shared folder of markdown files",
       "author": { "name": "agentweave" },
-      "source": { "source": "github", "repo": "agentweave/cortex" },
+      "source": { "source": "url", "url": "https://github.com/agentweave/cortex.git" },
       "category": "development"
     },
     {
       "name": "tension",
       "description": "A dial for agent autonomy — tight, default, loose, or free",
       "author": { "name": "agentweave" },
-      "source": { "source": "github", "repo": "agentweave/tension" },
+      "source": { "source": "url", "url": "https://github.com/agentweave/tension.git" },
       "category": "development"
     },
     {
       "name": "shuttle",
       "description": "Task-aware heartbeat for autonomous long-running work",
       "author": { "name": "agentweave" },
-      "source": { "source": "github", "repo": "agentweave/shuttle" },
+      "source": { "source": "url", "url": "https://github.com/agentweave/shuttle.git" },
       "category": "development"
     }
   ]
